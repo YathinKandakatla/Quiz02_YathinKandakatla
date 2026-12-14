@@ -75,6 +75,8 @@ def problem_02() -> float:
     # **** Start of your code *************************************************
     # Create a HopSkipJump attack and use it to attack the samples_to_attack
     # Return a variable x_test_adversarial with the attacked samples
+    attack = HopSkipJump(classifier)
+    x_test_adversarial = attack.generate(x=samples_to_attack)
 
     # **** End of your code ***************************************************
 

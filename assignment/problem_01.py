@@ -70,6 +70,9 @@ def problem_01() -> int:
     )
 
     # **** Start of your code *************************************************
+    explanation = explainer.explain_instance(
+        x_test[explain_index], clf.predict_proba, num_features=num_features
+    )
 
     # **** End of your code ***************************************************
 
